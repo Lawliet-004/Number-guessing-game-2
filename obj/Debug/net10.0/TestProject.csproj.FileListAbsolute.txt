@@ -1,0 +1,14 @@
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\bin\Debug\net10.0\TestProject.exe
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\bin\Debug\net10.0\TestProject.deps.json
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\bin\Debug\net10.0\TestProject.runtimeconfig.json
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\bin\Debug\net10.0\TestProject.dll
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\bin\Debug\net10.0\TestProject.pdb
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfoInputs.cache
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\TestProject.AssemblyInfo.cs
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\TestProject.csproj.CoreCompileInputs.cache
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\TestProject.dll
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\refint\TestProject.dll
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\TestProject.pdb
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\TestProject.genruntimeconfig.cache
+C:\Users\drago\Desktop\CsharpProjects_2\Project 4\TestProject\obj\Debug\net10.0\ref\TestProject.dll
